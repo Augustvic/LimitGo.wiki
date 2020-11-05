@@ -1,3 +1,3 @@
 * [[Home]]
-* Linear Collection
-  * [[ArrayList|ArrayListPage]]
+* [[Linear Collection|LinearCollectionPage]]
+  * [[ArrayList|LinearCollectionPage#ArrayList]]
