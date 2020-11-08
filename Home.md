@@ -1,11 +1,9 @@
 * Linear Collection
    - ArrayList
    - LinkedList
-   - Queue
    - PriorityQueue
-   - Deque
    - ArrayDeque
-   - Set
+   - HashSet
    - SortedSet
 
 * Map
