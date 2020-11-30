@@ -87,7 +87,20 @@ var _ = (*p).(Student)
 
 # ArrayDeque
 
+ArrayDeque is a resizable-array implementation of the Deque interface based on loop array, which may be faster than LinkedList when used as a queue or stack. It is worth to mention that loop array are widely used in saving memory.
 
+```golang
+// init
+var q = arraydeque.New()
+// add
+var a collection.Object = Student{1, "Alice"}
+var b collection.Object = Student{2, "Alice"}
+q.AddFirst(&a)
+q.AddLast(&b)
+// get
+var p = q.GetLast()
+var _ = (*p).(Student)
+```
 
 # HashSet
 
