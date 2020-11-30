@@ -7,7 +7,7 @@
    - [[SortedSet|LinearCollectionPage#SortedSet]]: Implementation the `SortedSet` interface backed by a sorted map.
 
 * [[Map|MapPage]]
-   - [[SkipListMap|MapPage#SkipListMap]]
+   - [[SkipListMap|MapPage#SkipListMap]]: A scalable `SortedMap` implementation based on skiplist. The elements are ordered according to the specific parameter '`precede`'. This collection implements all operations of `SortedMap` like add and remove.
 
 * Limiting
    - PermitLimiter
