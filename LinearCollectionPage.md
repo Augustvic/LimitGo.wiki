@@ -6,7 +6,7 @@ Since there is no concept of generics in golang yet, `Object`(equals to `interfa
 
 The interfaces of commonly used collection types are defined in `collection.go`, such as list, map, and so on. Most collections are belong to linear collection except Map (shown on the next Page). These interfaces and their implements are as follows:
 
-| Interface | Implement |
+| Interface | Implementation |
 | :-: | :-: |
 | List | ArrayList, LinkedList |
 | Stack | LinkedList |
