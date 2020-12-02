@@ -4,7 +4,7 @@
 
 ## SkipListMap
 
-The initialization of `SkipListMap` is a bit complicated because it may contains two or more different types of elements. In the following case, the type of key is `Teacher`, the type of value is the `Collection`, and the elements in each collection are of `Student` type.
+The initialization of `SkipListMap` is a bit complicated because it may contain two or more different types of elements. In the following case, the type of key is `Teacher`, the type of value is the `Collection`, and the elements in each collection are of `Student` type.
 
 ```go
 var precede = func(p1 *collection.Object, p2 *collection.Object) bool {
@@ -41,7 +41,7 @@ m.Put(&t6, &s3)
 m.Put(&t8, &s4)
 ```
 
-After that we can use the useful methods inside, such as `put` (to add elements) and `get` (to get elements).
+After that, we can use the useful methods inside, such as `put` (to add elements) and `get` (to get elements).
 
 ```go
 var t5 collection.Object = Teacher{5, "t5", 0}
@@ -62,16 +62,20 @@ k1 := m.FloorEntry(&temp1)
 
 ## SubMap
 
+Submaps returned by `SkipListMap` `submap` operations represent a subrange of mappings of their underlying maps. Instances of this class support all methods of their underlying maps, differing in that mappings or attempting to add mappings outside their range are ignored. Instances of this class are constructed only using the `subMap`, `headMap`, and `tailMap` methods of their underlying maps.
 
+```go
+var _ = m.SubMap(nil, false, nil, false)
+var _ = m.TailMap(&t4, true)
+var _ = m.HeadMap(&t2, true)
+```
 
-## EntrySet
+## EntrySet / KeySet / Values
 
+`EntrySet` is a `Set` view of the mappings contained in this map. The set is backed by the map, so changes to the map are reflected in the set, and vice-versa. `KeySet` a `SortedSet` view of the keys contained in this map, and `Values` is a `Collection` view of the values contained in this map.
 
-
-## KeySet
-
-
-
-## Values
-
-
+```go
+var _ = m.EntrySet()
+var _ = m.KeySet()
+var _ = m.Values()
+```
